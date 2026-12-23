@@ -217,8 +217,8 @@ export function WebApp() {
 
   const runCmd =
     desktopOs === 'win'
-      ? `git clone https://github.com/maittrish/yapflow.git\ncd yapflow\nnpm install\nnpm run dev`
-      : `git clone https://github.com/maittrish/yapflow.git\ncd yapflow\nnpm install\nnpm run dev`;
+      ? `git clone https://github.com/maittrish/Genz-Wispr-Flow.git\ncd Genz-Wispr-Flow\nnpm install\nnpm run dev`
+      : `git clone https://github.com/maittrish/Genz-Wispr-Flow.git\ncd Genz-Wispr-Flow\nnpm install\nnpm run dev`;
 
   const handleCopyCmd = async () => {
     await window.yapflow.copyText(runCmd);
@@ -282,6 +282,14 @@ export function WebApp() {
           </nav>
 
           <div className="flex items-center gap-2">
+            <a
+              href="https://github.com/maittrish/Genz-Wispr-Flow"
+              target="_blank"
+              rel="noreferrer"
+              className="hidden rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs font-medium text-zinc-300 transition hover:bg-white/10 hover:text-zinc-50 sm:inline-flex"
+            >
+              github
+            </a>
             <button
               type="button"
               onClick={() => {
